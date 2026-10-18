@@ -1,0 +1,1 @@
+execute as @e[type=marker,tag=trialglow_bell] at @s unless block ~ ~ ~ minecraft:bell run kill @s
