@@ -1,20 +1,20 @@
 {
-  "criteria": {
-    "trialglow": {
-      "trigger": "minecraft:placed_block",
-      "conditions": {
-        "location": {
-          "type": "location_check",
-          "predicate": {
-            "block": {
-              "blocks": "bell"
+    "criteria": {
+        "trialglow" {
+            "trigger": "minecraft:placed_block",
+            "conditions": {
+                "location": {
+                    "type": "location_check",
+                    "predicate": {
+                        "block": {
+                            "blocks": "bell"
+                        }
+                    }
+                }   
             }
-          }
         }
-      }
+    },
+    "rewards": {
+        "function": "trialglow:find_placed_bell"
     }
-  },
-  "rewards": {
-    "function": "trialglow:find_placed_bell"
-  }
 }
