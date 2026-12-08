@@ -1,21 +1,17 @@
 {
     "pack": {
-        "description": "Ring a bell on top of a trial spawner to make all its mobs glow!",
+        "description": "Ring a bell on top of a trial spawner to highlight its mobs",
         "pack_format": 48,
-        "supported_formats": [
-            48,
-            121
-        ],
-        "min_format": 48, 
-        "max_format": 121
+        "supported_formats": [48, 129],
+        "min_format": 48,
+        "max_format": 129
     },
     "overlays": {
         "entries": [
             {
-                "directory": "1.21-26.2",
-                "formats": [48, 107],
-                "min_format": 48,
-                "max_format": 107
+                "directory": "from_26_3_onwards",
+                "min_format": 111,
+                "max_format": 129
             }
         ]
     }
