@@ -9,9 +9,9 @@
     "overlays": {
         "entries": [
             {
-                "directory": "from_26_3_onwards",
-                "min_format": 111,
-                "max_format": 129
+                "directory": "1.21-26.2",
+                "min_format": 48,
+                "max_format": 110
             }
         ]
     }
